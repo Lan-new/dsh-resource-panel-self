@@ -1,0 +1,16 @@
+{
+  "name": "resource-library-panel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "知识库+资源库可视化面板（Node + SQLite + Vue）",
+  "type": "module",
+  "scripts": {
+    "scan": "node server/scanner.js",
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "archiver": "^7.0.1"
+  }
+}
